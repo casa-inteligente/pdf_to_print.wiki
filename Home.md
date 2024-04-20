@@ -1,1 +1,1 @@
-Welcome to the pdf_to_print wiki!
+Criado para relatar alguns pontos cruciais- para o software.
